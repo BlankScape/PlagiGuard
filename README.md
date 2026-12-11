@@ -11,6 +11,64 @@ It compares a suspicious document (A) with a candidate source (B) using three in
 
 `P = wE·E + wC·C + wS·S` (weights ≥ 0, normalised to sum to 1). **P is a similarity indicator, not proof of plagiarism.**
 
+### Architecture & Detection Pipeline
+
+```mermaid
+flowchart TB
+    subgraph Inputs["Input Documents (In-Memory)"]
+        A["Document A (Suspicious)<br/>PDF / DOCX / TXT"]
+        B["Document B (Candidate Source)<br/>PDF / DOCX / TXT"]
+    end
+
+    Parse["document_parser.py<br/>PyMuPDF · python-docx · TXT validation"]
+    Prep["preprocessing.py<br/>Text cleaning · Body/Reference split · Sentence segmentation"]
+
+    A --> Parse
+    B --> Parse
+    Parse --> Prep
+
+    subgraph Signals["Three Independent Similarity Signals"]
+        direction TB
+        subgraph Ent["Entity Branch"]
+            NER["ner_extractor.py<br/>spaCy NER + TECH heuristics"]
+            EM["entity_matcher.py<br/>Type-weighted Jaccard & Containment<br/>+ Context-word check"]
+            NER --> EM
+        end
+
+        subgraph Cit["Citation Branch"]
+            CE["citation_extractor.py<br/>In-text citations · Refs · DOIs"]
+            CM["citation_matcher.py<br/>Union-Find identity · LCCS<br/>GCT · CPA-inspired · Overlap"]
+            CE --> CM
+        end
+
+        subgraph Sem["Semantic Branch"]
+            CH["Sentence Windows<br/>(default 2 sentences/chunk)"]
+            SM["semantic_matcher.py<br/>Sentence-BERT cosine similarity<br/>Greedy non-overlapping pairs"]
+            CH --> SM
+        end
+    end
+
+    Prep --> NER
+    Prep --> CE
+    Prep --> CH
+
+    EM -->|"E (0–1)"| Fuse
+    CM -->|"C (0–1 or n/a)"| Fuse
+    SM -->|"S (0–1)"| Fuse
+
+    Fuse["score_fusion.py<br/>P = wE·E + wC·C + wS·S<br/>(re-normalises unavailable signals)"]
+
+    subgraph Outputs["UI, Persistence & Export"]
+        UI["app.py (Streamlit)<br/>Gauge · Passages · Entities · Citations"]
+        Rep["report_generator.py<br/>TXT & PDF (ReportLab) Reports"]
+        DB["database.py<br/>SQLite History (scores only)"]
+    end
+
+    Fuse --> UI
+    Fuse --> Rep
+    Fuse --> DB
+```
+
 ---------------------------------------------------------------------------------------------------
 
 ## 1. Windows installation (recommended path)
@@ -90,6 +148,21 @@ python -m experiments.ablation --features results\pair_features.csv --out result
 * **Systems**: TF-IDF + cosine · Sentence-BERT · NER + citation · full hybrid. **Ablation**: hybrid without NER / citation / semantic.
 * **Outputs** (`results/`): `system_metrics.csv`, `ablation.csv`, `pair_features.csv`, `run_meta.json` – precision, recall, F1, false-positive rate, runtime. Undefined metrics stay empty; the dashboard labels unavailable results.
 * If a model is missing the run stops unless `--allow-fallback` is given, and fallback rows are labelled in the CSV and dashboard.
+
+```mermaid
+flowchart LR
+    Man["manifest.csv<br/>pair_id, file_a, file_b, label"] --> Split["Connected-Component Split<br/>60% train / 20% val / 20% test<br/>(zero document leakage)"]
+    Split --> Train["train split<br/>Fit TF-IDF baseline only"]
+    Split --> Val["val split<br/>Tune thresholds &<br/>grid-search fusion weights"]
+    Split --> Test["test split<br/>Single evaluation:<br/>TF-IDF · SBERT · NER+Cit · Hybrid"]
+    Train --> Test
+    Val --> Test
+    Test --> Out1["results/system_metrics.csv<br/>results/pair_features.csv<br/>results/run_meta.json"]
+    Out1 --> Abl["experiments/ablation.py<br/>Leave-one-signal-out<br/>(w/o Entity, Citation, Semantic)"]
+    Abl --> Out2["results/ablation.csv"]
+    Out1 --> Dash["Streamlit UI<br/>Research Evaluation Tab"]
+    Out2 --> Dash
+```
 
 > **The bundled `data/eval_demo` set is 32 hand-written, synthetic pairs – it only demonstrates that the code runs.** The test split holds 8 pairs, so differences between systems are *not* meaningful. For real conclusions (e.g. the project’s PAN-based plan) build a manifest from a larger labelled corpus and re-run. No result in this repository is a claim that the hybrid outperforms other detectors. `results/` is shipped empty on purpose.
 
