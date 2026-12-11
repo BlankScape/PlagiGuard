@@ -128,3 +128,4 @@ Documents are parsed **in memory** (no temp files, nothing written to disk) and 
 | Slow on long documents | Increase *Sentences per passage* or use `en_core_web_sm`; chunks are capped automatically. |
 
 # PlagiGuard
+#Nikhil Kumar
