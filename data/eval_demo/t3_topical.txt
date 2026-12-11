@@ -1,0 +1,5 @@
+Lexical baselines remain competitive for detecting verbatim copying. TF-IDF vectors compared with cosine similarity flag near-identical passages quickly and require no pre-trained model. However, Foltynek et al. noted in their 2019 survey that such methods struggle when authors rewrite or translate text [1]. We measured recall on a corpus of 300 paraphrased paragraphs and found that character n-gram fingerprints retrieved fewer than half of them. Combining lexical and semantic features is therefore attractive, since BERT-style embeddings [2] were not designed for exact string overlap.
+
+References
+[1] T. Foltynek, N. Meuschke, and B. Gipp, "Academic plagiarism detection: A systematic literature review," ACM Computing Surveys, 2019, doi:10.1145/3345317.
+[2] J. Devlin, M.-W. Chang, K. Lee, and K. Toutanova, "BERT: Pre-training of deep bidirectional transformers for language understanding," in Proc. NAACL-HLT, 2019, doi:10.18653/v1/N19-1423.

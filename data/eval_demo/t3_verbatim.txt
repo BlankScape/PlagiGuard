@@ -1,0 +1,5 @@
+Measuring semantic textual similarity with BERT requires feeding both sentences through the network jointly, which makes large-scale comparison prohibitively expensive. Reimers and Gurevych proposed Sentence-BERT in 2019, a siamese architecture that produces fixed-size sentence embeddings comparable with cosine similarity [1]. The approach builds on the pre-trained encoder introduced by Devlin et al. [2]. Subsequent work has used these embeddings for clustering, semantic search and paraphrase mining. These observations motivate the remainder of this work. We argue that sentence embeddings are well suited to detecting paraphrased passages in academic text.
+
+References
+[1] N. Reimers and I. Gurevych, "Sentence-BERT: Sentence embeddings using Siamese BERT-networks," in Proc. EMNLP-IJCNLP, 2019, doi:10.18653/v1/D19-1410.
+[2] J. Devlin, M.-W. Chang, K. Lee, and K. Toutanova, "BERT: Pre-training of deep bidirectional transformers for language understanding," in Proc. NAACL-HLT, 2019, doi:10.18653/v1/N19-1423.

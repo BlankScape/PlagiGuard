@@ -1,0 +1,5 @@
+Offline reinforcement learning aims to learn policies from a fixed dataset of logged interactions, without further exploration. This is attractive in healthcare and robotics, where experimentation is costly or unsafe. Levine and colleagues give a tutorial treatment of the field and list distributional shift as its central difficulty [1]. Online methods such as the deep Q-network of Mnih et al. [2] assume that the agent can try out its own actions, so they tend to extrapolate badly when trained on static data. Conservative value estimation is currently the most common remedy.
+
+References
+[1] S. Levine, A. Kumar, G. Tucker, and J. Fu, "Offline reinforcement learning: Tutorial, review, and perspectives on open problems," arXiv:2005.01643, 2020.
+[2] V. Mnih et al., "Human-level control through deep reinforcement learning," Nature, 2015, doi:10.1038/nature14236.

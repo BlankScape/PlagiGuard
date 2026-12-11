@@ -1,0 +1,6 @@
+Increasing network depth improved image classification accuracy, yet very deep plain networks became harder to optimise because of a degradation problem. He et al. Their 152-layer ResNet won the ILSVRC 2015 classification task with a top-5 error of 3.57 percent on ImageNet. Earlier, Krizhevsky, Sutskever and Hinton had shown with AlexNet that deep convolutional networks trained on GPUs could transform visual recognition [2]. Simonyan and Zisserman at Oxford then demonstrated with VGG that depth with small 3x3 filters was a key ingredient [3]. These observations motivate the remainder of this work. Residual learning has since become a standard building block in vision and beyond.
+
+References
+[1] K. He, X. Zhang, S. Ren, and J. Sun, "Deep residual learning for image recognition," in Proc. IEEE CVPR, 2016, doi:10.1109/CVPR.2016.90.
+[2] A. Krizhevsky, I. Sutskever, and G. E. Hinton, "ImageNet classification with deep convolutional neural networks," in Advances in Neural Information Processing Systems, 2012.
+[3] K. Simonyan and A. Zisserman, "Very deep convolutional networks for large-scale image recognition," in Proc. ICLR, 2015.

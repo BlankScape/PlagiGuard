@@ -1,0 +1,6 @@
+Sequence transduction was for many years the domain of recurrent networks, whose step-by-step computation makes training hard to parallelise. In 2017 a Google team led by Vaswani proposed the Transformer, which dispenses with recurrence and relies solely on multi-head self-attention [2]. On the WMT 2014 English-to-German benchmark it reached 28.4 BLEU while needing far less training time than previous models. BERT, a bidirectional Transformer encoder pre-trained by Devlin and co-authors on unlabelled text, then improved the state of the art on eleven NLP benchmarks [1]. OpenAI researchers led by Brown enlarged the Transformer decoder to 175 billion parameters for GPT-3, which displayed impressive few-shot learning [3]. Taken together, these findings account for the dominance of attention-based architectures in present-day language technology.
+
+References
+[1] Devlin, J., Chang, M.-W., Lee, K., & Toutanova, K. (2019). BERT: Pre-training of deep bidirectional transformers for language understanding. NAACL-HLT. https://doi.org/10.18653/v1/N19-1423
+[2] Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., Kaiser, L., & Polosukhin, I. (2017). Attention is all you need. Advances in Neural Information Processing Systems.
+[3] Brown, T., et al. (2020). Language models are few-shot learners. Advances in Neural Information Processing Systems.

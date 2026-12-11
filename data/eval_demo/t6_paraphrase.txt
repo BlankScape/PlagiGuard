@@ -1,0 +1,6 @@
+Neural function approximation and reward-driven decision making are brought together in deep reinforcement learning. A deep Q-network trained by Mnih and colleagues at DeepMind attained human-level play on numerous Atari 2600 titles using only raw pixels (Mnih et al., 2015). AlphaGo, by Silver et al., paired deep networks with Monte Carlo tree search and beat the European Go champion Fan Hui (Silver et al., 2016). At OpenAI, Schulman and co-authors put forward Proximal Policy Optimization, a simpler policy-gradient algorithm that is now widely used by default (Schulman et al., 2017). The methods differ in how sample-efficient and stable they are, yet every one of them depends on vast amounts of simulated experience.
+
+References
+Mnih, V., et al. (2015). Human-level control through deep reinforcement learning. Nature. https://doi.org/10.1038/nature14236
+Schulman, J., Wolski, F., Dhariwal, P., Radford, A., & Klimov, O. (2017). Proximal policy optimization algorithms. arXiv:1707.06347.
+Silver, D., et al. (2016). Mastering the game of Go with deep neural networks and tree search. Nature. https://doi.org/10.1038/nature16961

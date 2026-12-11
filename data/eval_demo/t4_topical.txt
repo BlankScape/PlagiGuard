@@ -1,0 +1,5 @@
+Extracting references automatically from PDF files is error-prone because journals use many different layouts. GROBID, an open-source library created by Patrice Lopez, applies conditional random fields to parse bibliographic strings into structured fields such as authors, title and year [1]. Parsing quality matters for plagiarism analysis, because a citation that cannot be resolved cannot be compared reliably with a citation in another document. In practice we found that scanned theses and documents with footnote-style references caused most failures. Foltynek et al. also point out that many detection systems ignore references altogether [2].
+
+References
+[1] P. Lopez, "GROBID: Combining automatic bibliographic data recognition and term extraction for scholarship publications," in Research and Advanced Technology for Digital Libraries (ECDL), 2009.
+[2] T. Foltynek, N. Meuschke, and B. Gipp, "Academic plagiarism detection: A systematic literature review," ACM Computing Surveys, 2019, doi:10.1145/3345317.

@@ -1,0 +1,6 @@
+In 2014 Goodfellow and his co-authors at the Universite de Montreal proposed generative adversarial networks [3]. Random noise is turned into samples by a generator, and a discriminator is trained to distinguish those samples from real data; both networks play a minimax game against each other. The convolutional DCGAN architecture of Radford, Metz and Chintala later made image training more stable [1]. To limit mode collapse, Arjovsky, Chintala and Bottou swapped the original Jensen-Shannon objective for the Wasserstein distance [2]. Even with this progress, how best to evaluate generative models remains unresolved.
+
+References
+[1] A. Radford, L. Metz, and S. Chintala, "Unsupervised representation learning with deep convolutional generative adversarial networks," in Proc. ICLR, 2016.
+[2] M. Arjovsky, S. Chintala, and L. Bottou, "Wasserstein generative adversarial networks," in Proc. ICML, 2017.
+[3] I. Goodfellow, J. Pouget-Abadie, M. Mirza, B. Xu, D. Warde-Farley, S. Ozair, A. Courville, and Y. Bengio, "Generative adversarial nets," in Advances in Neural Information Processing Systems, 2014.

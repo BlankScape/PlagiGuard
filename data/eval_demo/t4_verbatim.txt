@@ -1,0 +1,6 @@
+Citation-based plagiarism detection examines the pattern of references in a document instead of its wording. Gipp, Meuschke and Beel compared text-based and citation-based detectors on the GuttenPlag documentation and found that citation analysis exposed disguised plagiarism that text tools missed [1]. Gipp argued in his 2014 monograph that co-citation proximity forms a language-independent fingerprint of a text [2]. A 2019 systematic review of 239 papers by Foltynek, Meuschke and Gipp concluded that citation-based methods are less mature than lexical ones [3]. These observations motivate the remainder of this work. They work best for documents with a dense citation structure, such as scientific articles.
+
+References
+[1] B. Gipp, N. Meuschke, and J. Beel, "Comparative evaluation of text- and citation-based plagiarism detection approaches using GuttenPlag," in Proc. ACM/IEEE Joint Conference on Digital Libraries (JCDL), 2011.
+[2] B. Gipp, "Citation-based plagiarism detection: Detecting disguised and cross-language plagiarism using citation pattern analysis," Springer Vieweg, 2014.
+[3] T. Foltynek, N. Meuschke, and B. Gipp, "Academic plagiarism detection: A systematic literature review," ACM Computing Surveys, 2019, doi:10.1145/3345317.

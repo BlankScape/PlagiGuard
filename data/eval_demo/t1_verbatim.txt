@@ -1,0 +1,6 @@
+Recurrent networks long dominated sequence transduction, but their sequential computation limits parallelism during training. Vaswani et al. The architecture achieved a BLEU score of 28.4 on the WMT 2014 English-to-German translation task and trained in a fraction of the time required by earlier systems. Devlin and colleagues later pre-trained a bidirectional Transformer encoder called BERT on large unlabelled corpora, which set new records on eleven natural language processing benchmarks [2]. Brown et al. at OpenAI scaled the decoder side of the Transformer to 175 billion parameters in GPT-3 and showed strong few-shot behaviour [3]. These observations motivate the remainder of this work. Together these results explain why attention-based models now underpin most modern language technology.
+
+References
+[1] A. Vaswani, N. Shazeer, N. Parmar, J. Uszkoreit, L. Jones, A. N. Gomez, L. Kaiser, and I. Polosukhin, "Attention is all you need," in Advances in Neural Information Processing Systems, 2017.
+[2] J. Devlin, M.-W. Chang, K. Lee, and K. Toutanova, "BERT: Pre-training of deep bidirectional transformers for language understanding," in Proc. NAACL-HLT, 2019, doi:10.18653/v1/N19-1423.
+[3] T. Brown et al., "Language models are few-shot learners," in Advances in Neural Information Processing Systems, 2020.

@@ -1,0 +1,35 @@
+{
+  "note": "Synthetic, hand-written demonstration texts - not real student work and not a benchmark.",
+  "pairs": [
+    {
+      "name": "Paraphrased copy (expected: high similarity indicator)",
+      "a": "sample_source.txt",
+      "b": "sample_paraphrase.txt",
+      "truth": "paraphrase of A"
+    },
+    {
+      "name": "Near-verbatim copy (expected: high similarity indicator)",
+      "a": "sample_source.txt",
+      "b": "sample_verbatim.txt",
+      "truth": "verbatim with small edits"
+    },
+    {
+      "name": "Same topic, independent text (expected: low/moderate)",
+      "a": "sample_source.txt",
+      "b": "sample_same_topic_original.txt",
+      "truth": "independent, shares a reference"
+    },
+    {
+      "name": "Unrelated topics (expected: low)",
+      "a": "sample_source.txt",
+      "b": "sample_unrelated.txt",
+      "truth": "different topic"
+    },
+    {
+      "name": "Same paraphrase pair as PDF vs DOCX (format test)",
+      "a": "sample_source.pdf",
+      "b": "sample_paraphrase.docx",
+      "truth": "paraphrase of A"
+    }
+  ]
+}

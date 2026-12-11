@@ -1,0 +1,5 @@
+Data augmentation is an inexpensive way to improve generalisation when labelled images are scarce. Random cropping, horizontal flipping and colour jitter are standard in ImageNet training pipelines, and Cubuk et al. showed that learned augmentation policies can add further gains (Cubuk et al., 2019). We evaluate these techniques on a small dataset of 5,000 chest X-ray images collected at a regional hospital in Pune. Contrary to our expectation, colour jitter gave no benefit for greyscale radiographs, whereas elastic deformations did. Our results suggest that augmentation policies should be selected for each imaging modality. Residual networks (He et al., 2016) served as the backbone for all experiments.
+
+References
+Cubuk, E. D., Zoph, B., Mane, D., Vasudevan, V., & Le, Q. V. (2019). AutoAugment: Learning augmentation strategies from data. CVPR.
+He, K., Zhang, X., Ren, S., & Sun, J. (2016). Deep residual learning for image recognition. IEEE CVPR. https://doi.org/10.1109/CVPR.2016.90

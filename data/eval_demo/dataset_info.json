@@ -1,0 +1,6 @@
+{
+  "name": "PlagiGuard synthetic demo set",
+  "synthetic": true,
+  "description": "Hand-written demonstration texts (8 topics). Label 1 = text of B was copied (verbatim with edits) or paraphrased from A; label 0 = same-topic or different-topic text that was NOT derived from A. NOT a benchmark.",
+  "n_pairs": 32
+}

@@ -1,0 +1,5 @@
+Denoising diffusion probabilistic models of Ho, Jain and Abbeel generate images by reversing a gradual noising process [1]. Unlike generative adversarial networks [2], they are trained with a simple regression objective and avoid the instabilities of adversarial training. The price is slow sampling, because hundreds of network evaluations are needed for each image. Researchers at Stability AI and elsewhere have therefore concentrated on faster samplers and on running diffusion in a compressed latent space. For small laboratories, diffusion has become the default choice for image synthesis.
+
+References
+[1] J. Ho, A. Jain, and P. Abbeel, "Denoising diffusion probabilistic models," in Advances in Neural Information Processing Systems, 2020.
+[2] I. Goodfellow, J. Pouget-Abadie, M. Mirza, B. Xu, D. Warde-Farley, S. Ozair, A. Courville, and Y. Bengio, "Generative adversarial nets," in Advances in Neural Information Processing Systems, 2014.

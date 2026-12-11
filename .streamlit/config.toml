@@ -1,0 +1,18 @@
+[server]
+maxUploadSize = 15
+headless = true
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#2F6FED"
+backgroundColor = "#F4F6FB"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0F1B33"
+
+[theme.sidebar]
+backgroundColor = "#0B1B3A"
+secondaryBackgroundColor = "#13264F"
+textColor = "#DCE6FA"

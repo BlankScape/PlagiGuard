@@ -1,0 +1,5 @@
+Molecular dynamics simulation remains the reference method for studying how proteins move over time. Shaw and colleagues at D. E. Shaw Research built Anton, a special-purpose machine that made microsecond-scale simulations routine [1]. A predicted static structure, such as those produced by AlphaFold [2], is only a starting point for such simulations, because function often depends on conformational change. In our group's work at the Indian Institute of Science, we use predicted structures to seed ensembles of short trajectories. Free-energy estimates from these ensembles agreed reasonably with experimental binding data for most of the kinases we tested.
+
+References
+[1] D. E. Shaw et al., "Anton, a special-purpose machine for molecular dynamics simulation," Communications of the ACM, 2008.
+[2] J. Jumper et al., "Highly accurate protein structure prediction with AlphaFold," Nature, 2021, doi:10.1038/s41586-021-03819-2.

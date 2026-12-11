@@ -1,0 +1,6 @@
+Without gathering raw data in one place, federated learning fits a common model over numerous devices. Google researchers McMahan et al. proposed Federated Averaging: every client takes several local gradient steps and the server then averages the resulting updates [3]. When the data on different clients is not identically distributed, convergence can suffer; Li and co-authors responded with FedProx, which adds a proximal term to each client's local objective [1]. A survey by Kairouz et al. covers outstanding problems such as privacy, communication cost and robustness [2]. Today the approach is used in production for next-word prediction on mobile keyboards.
+
+References
+[1] T. Li, A. K. Sahu, M. Zaheer, M. Sanjabi, A. Talwalkar, and V. Smith, "Federated optimization in heterogeneous networks," in Proc. MLSys, 2020.
+[2] P. Kairouz et al., "Advances and open problems in federated learning," Foundations and Trends in Machine Learning, 2021.
+[3] H. B. McMahan, E. Moore, D. Ramage, S. Hampson, and B. Aguera y Arcas, "Communication-efficient learning of deep networks from decentralized data," in Proc. AISTATS, 2017.

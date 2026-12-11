@@ -1,0 +1,5 @@
+Using BERT to judge how similar two sentences are demands that both be processed together in a single pass, so comparing large collections becomes impractically costly. In 2019 Reimers and Gurevych presented Sentence-BERT, a siamese network that yields fixed-length sentence vectors which can be compared with cosine similarity [2]. Locating the closest pair among 10,000 sentences shrinks from roughly 65 hours using BERT to about 5 seconds with Sentence-BERT. It is built on the pre-trained encoder of Devlin et al. [1]. Later studies have applied such embeddings to clustering, semantic search and paraphrase mining. Sentence embeddings, in our view, are a good fit for finding paraphrased passages in scholarly writing.
+
+References
+[1] Devlin, J., Chang, M.-W., Lee, K., & Toutanova, K. (2019). BERT: Pre-training of deep bidirectional transformers for language understanding. NAACL-HLT. https://doi.org/10.18653/v1/N19-1423
+[2] Reimers, N., & Gurevych, I. (2019). Sentence-BERT: Sentence embeddings using Siamese BERT-networks. EMNLP-IJCNLP. https://doi.org/10.18653/v1/D19-1410

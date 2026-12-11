@@ -1,0 +1,6 @@
+Deeper networks tend to classify images more accurately, but when plain architectures grow very deep they suffer from a degradation problem that makes optimisation difficult. A Microsoft Research team (He et al., 2016) tackled the issue with identity skip connections, so that stacked layers fit residual mappings. The resulting 152-layer ResNet took first place in the 2015 ILSVRC classification challenge, achieving 3.57 percent top-5 error on ImageNet. This followed AlexNet (Krizhevsky et al., 2012), which showed that GPU-trained deep convolutional networks could revolutionise visual recognition, and VGG (Simonyan & Zisserman, 2015), from Oxford, which highlighted the importance of depth built from small 3x3 filters. Residual blocks have since become a standard component well outside computer vision.
+
+References
+He, K., Zhang, X., Ren, S., & Sun, J. (2016). Deep residual learning for image recognition. IEEE CVPR. https://doi.org/10.1109/CVPR.2016.90
+Krizhevsky, A., Sutskever, I., & Hinton, G. E. (2012). ImageNet classification with deep convolutional neural networks. Advances in Neural Information Processing Systems.
+Simonyan, K., & Zisserman, A. (2015). Very deep convolutional networks for large-scale image recognition. ICLR.
