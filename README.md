@@ -126,3 +126,5 @@ Documents are parsed **in memory** (no temp files, nothing written to disk) and 
 | PDF shows “scanned / no extractable text” | OCR it first (e.g. OCRmyPDF), then upload the searchable PDF. |
 | Port in use | `streamlit run app.py --server.port 8600` |
 | Slow on long documents | Increase *Sentences per passage* or use `en_core_web_sm`; chunks are capped automatically. |
+
+# PlagiGuard
